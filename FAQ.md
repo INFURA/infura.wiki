@@ -5,6 +5,10 @@
 INFURA doesn't store accounts and therefore you can't use INFURA to sign a transaction. Instead, use INFURA to get the nonce and to do gas calculation. You will then have to use your own Middleware to handle actual signing as that will require your private key. Finally, submit the raw tx to INFURA and ask for it's receipt to show details. More details and examples can be found here: [https://github.com/MetaMask/provider-engine](https://github.com/MetaMask/provider-engine)
 
 
-###Does INFURA support eth_sendTransaction?   
-There are no local accounts in INFURA, therefore INFURA is unable to send a tx. This method is disabled.  
+###Does INFURA support all RPC methods?   
+There are no local accounts in INFURA, therefore the following methods are disabled:  
 
+`eth_coinbase`  
+`eth_accounts`  
+`eth_sign`  
+`eth_sendTransaction`  
