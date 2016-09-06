@@ -1,4 +1,3 @@
-# Overview
 INFURA is an IPFS and Ethereum infrastructure cluster.
 
 # Mission Statement
