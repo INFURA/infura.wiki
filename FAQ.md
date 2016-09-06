@@ -2,8 +2,6 @@
  Frequently Asked Questions
 ============================
 
-.. contents::
-   :depth: 4
 
 
 Q. How do I sign and send a transaction with INFURA? 
@@ -20,5 +18,5 @@ There are no local accounts in INFURA, therefore the following methods are disab
 `eth_coinbase`  
 `eth_accounts`  
 `eth_sign`  
-`eth_sendTransaction`  
+`eth_sendTransaction`
 
