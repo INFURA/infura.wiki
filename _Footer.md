@@ -1,1 +1,2 @@
-![ConsenSys](https://infura.io/assets/img/consensys-logo_100px.png) [A ConsenSys formation](https://consensys.net)
+![ConsenSys](https://github.com/INFURA/Infura/blob/master/consensys_logo_30px.png?raw=true)  
+INFURA is a Service of [ConsenSys AG](https://consensys.net)
